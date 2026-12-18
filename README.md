@@ -1,8 +1,3 @@
-cd fns-adapter
-uv sync                 # создаст .venv по pyproject.toml + uv.lock
-cp .env.example .env    # впишите SOAP_ENDPOINT — адрес эмулятора из задания
-uv run uvicorn app.main:app --port 8000# FNS NPD Adapter
-
 Мини-сервис — адаптер между внутренним REST API и SOAP-сервисом ФНС (эмулятор):
 привязка самозанятого (НП НПД) к партнёру, асинхронный поллинг статусов,
 полный аудит обмена, строгие лимиты запросов с персистентной очередью.
